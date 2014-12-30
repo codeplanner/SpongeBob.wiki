@@ -1,12 +1,12 @@
-# Resources
+## Resources
 
 SpongeBob is available on [nuget](https://www.nuget.org/packages/SpongeBob)
 
-# Pre-Req
+## Pre-Req
 
 SpongeBob is only tested on Visual Studio 2013, but should also work on Visual Studio 2012 and Visual Studio 2010
 
-# Installation
+## Installation
 
 Install SpongeBob using the `Package Manager Console`.
 Then just type 
@@ -15,7 +15,7 @@ Then just type
 
 _Note that `Install-Package SpongeBob -version 0.0.3` is needed right now since the package is hidden on nuget_
 
-# What did you get?
+## What did you get?
 
 After the installation you will se 3 new projects
 * .Core
