@@ -11,7 +11,7 @@ SpongeBob is only tested on Visual Studio 2013 update 4, but should also work on
 Install SpongeBob using the `Package Manager Console`.
 Then just type 
 
-    `Install-Package SpongeBob`
+    Install-Package SpongeBob
 
 _Note that `Install-Package SpongeBob -version 0.0.3` is needed right now since the package is hidden on nuget_
 
