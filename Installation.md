@@ -4,7 +4,7 @@ SpongeBob is available on [nuget](https://www.nuget.org/packages/SpongeBob)
 
 ## Pre-Req
 
-SpongeBob is only tested on Visual Studio 2013, but should also work on Visual Studio 2012 and Visual Studio 2010
+SpongeBob is only tested on Visual Studio 2013 update 4, but should also work on Visual Studio 2012 and Visual Studio 2010
 
 ## Installation
 
