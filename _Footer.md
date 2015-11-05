@@ -1,1 +1,1 @@
-![SpongeBob](http://xsockets.net/$2/file/spongebob.gif)
+![SpongeBob](https://xsockets.net/wp-content/uploads/2015/11/spongebob.png)
